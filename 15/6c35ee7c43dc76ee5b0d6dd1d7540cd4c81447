@@ -1,0 +1,14 @@
+README.md
+  h_280204a6b56601 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "156c35ee7c43dc76ee5b0d6dd1d7540cd4c81447",
+  "prompts": {},
+  "humans": {
+    "h_280204a6b56601": {
+      "author": "natthaphon.kha <natthaphon.kha@skyai.co.th>"
+    }
+  }
+}
